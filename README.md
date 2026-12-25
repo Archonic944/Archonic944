@@ -6,6 +6,7 @@ See my website here: https://gabe.so
 
 **Projects:**
 - [midigym](https://github.com/Archonic944/midigym): robust piano chord typing test
+- [POWBlock](https://github.com/Archonic944/POWBlock): no-JS proof of work/bot test
 - [pmdas.asm](https://github.com/Archonic944/csc223/blob/main/presentations/expression_parser.md): Mathematical expression parser in 8080 assembly
 - [metro](https://github.com/Archonic944/metro): cross platform globally phase-locked CLI metronome
 - [ShrinkENG](https://github.com/Archonic944/ShrinkENG): english language bytecode generation
